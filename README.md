@@ -3,6 +3,11 @@
 A decentralized web application that ensures **transparency, authenticity, and traceability** in product delivery across the supply chain — from **Seller → Distributor → Customer** — using **Blockchain** and **QR-based verification**.
 
 ---
+video:
+
+https://github.com/user-attachments/assets/3c18c61f-8dc7-404a-961a-b948cbc3b776
+
+
 
 ## 🚀 Features
 
